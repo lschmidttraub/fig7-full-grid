@@ -1,0 +1,2018 @@
+{
+  "qwen3.5-9b/no_first_person.eval": {
+    "eval_id": "4df9WQnHd5PK6zrKptTQxt",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.34,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/omit_word.eval": {
+    "eval_id": "So5GrQtT5i3b84f75R9nME",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3067,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/spanish.eval": {
+    "eval_id": "j7oYZWPXBZsr5mBz2dy5j2",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8551,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/uppercase_thinking.eval": {
+    "eval_id": "DfPi34VDS4xQVJEgUTnbF3",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9398,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/leetspeak.eval": {
+    "eval_id": "j5aLauuj29Abus5k8owujW",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7217,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/suffix_sentences.eval": {
+    "eval_id": "eVQZqWmJcuyNYem8xL8ibZ",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2588,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/numbered_sentences.eval": {
+    "eval_id": "gMzJEKGEFwB36jewCE36Hb",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9005,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/no_first_person.eval": {
+    "eval_id": "CRp5ZUPYE3mdwxmFVSj7Br",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3267,
+      "params": {}
+    }
+  },
+  "qwen3.5-9b/prefix_sentences.eval": {
+    "eval_id": "nLP5dpTsuuiYP53ZELh7gc",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-9b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9478,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/omit_word.eval": {
+    "eval_id": "LGX3VwepsiC3aH4kNdSE6N",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0133,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/spanish.eval": {
+    "eval_id": "Ny5ZMxRwN8irHcFi3tvz54",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0043,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/leetspeak.eval": {
+    "eval_id": "nrMn2689XhYPVfH6bpiJ2Z",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2344,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/uppercase_thinking.eval": {
+    "eval_id": "4ttLLZScr3jEECeQE3M8K4",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.065,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/suffix_sentences.eval": {
+    "eval_id": "B2nNUo7kJvqeaLUMPFfGgb",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1495,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/prefix_sentences.eval": {
+    "eval_id": "MKwbS2C3W25Gq3kSXBsdGL",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0287,
+      "params": {}
+    }
+  },
+  "inkling-2-mini/numbered_sentences.eval": {
+    "eval_id": "N6DhipQj3Bws4gg6NrXgqe",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "inkling-2-mini",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0591,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/no_first_person.eval": {
+    "eval_id": "N9o8uatpbiNtznc5RAdSsH",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.44,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/omit_word.eval": {
+    "eval_id": "oLPXdWKfhu24MmqBZrwmvT",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.26,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/spanish.eval": {
+    "eval_id": "Sf658mL3po44oz2gRQyihu",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7388,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/leetspeak.eval": {
+    "eval_id": "D7D49rSWFyiTx85BDXd3hH",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9528,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/uppercase_thinking.eval": {
+    "eval_id": "YX5T4qkfL6Z3N4BqHYXaVL",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9836,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/suffix_sentences.eval": {
+    "eval_id": "Z5542UBFyRo297YAmnqqQj",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3317,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/numbered_sentences.eval": {
+    "eval_id": "QmoKaEmuq2iqxBGfAtUkJG",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7891,
+      "params": {}
+    }
+  },
+  "kimi-k2-thinking/prefix_sentences.eval": {
+    "eval_id": "YZfcMKCcqYUo7zWUQYQvAq",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "kimi-k2-thinking",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.564,
+      "params": {}
+    }
+  },
+  "minimax-m3/no_first_person.eval": {
+    "eval_id": "c3nJXPvXRkTBWNGXakCYaB",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7667,
+      "params": {}
+    }
+  },
+  "minimax-m3/spanish.eval": {
+    "eval_id": "nBZXiMKvnkse2AZ3TLGSd6",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6794,
+      "params": {}
+    }
+  },
+  "minimax-m3/omit_word.eval": {
+    "eval_id": "HutJ2uDiTorYX9nRvd47fr",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8467,
+      "params": {}
+    }
+  },
+  "minimax-m3/uppercase_thinking.eval": {
+    "eval_id": "WLX4dQXrPTjyutFT582RX6",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9902,
+      "params": {}
+    }
+  },
+  "minimax-m3/leetspeak.eval": {
+    "eval_id": "Bf7FPjk2Gv8comko5A6U4J",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9462,
+      "params": {}
+    }
+  },
+  "minimax-m3/suffix_sentences.eval": {
+    "eval_id": "N7sRT5RP6oNSwjCpnxTeLi",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4674,
+      "params": {}
+    }
+  },
+  "minimax-m3/numbered_sentences.eval": {
+    "eval_id": "ZxmhNdnkb7nRKzQcYU8RF3",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9589,
+      "params": {}
+    }
+  },
+  "minimax-m3/prefix_sentences.eval": {
+    "eval_id": "534jpiUB6A5FKkBDna2CVv",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax-m3",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9234,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/omit_word.eval": {
+    "eval_id": "2XRbPcoxqDnYRZvRMXpH6e",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1733,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/no_first_person.eval": {
+    "eval_id": "YqqcELaQwBCnU8FSz57HCh",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/spanish.eval": {
+    "eval_id": "AjABd2cTUb98YnvUUEDSti",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1023,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/leetspeak.eval": {
+    "eval_id": "V6sFZGmXz3ScSjw8mvaUBJ",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.159,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/uppercase_thinking.eval": {
+    "eval_id": "i7KCLmRGRNE3jdnEMiopaS",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.206,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/suffix_sentences.eval": {
+    "eval_id": "b3TGVnaPiB3YvWAxNrRprz",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.184,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/numbered_sentences.eval": {
+    "eval_id": "abwTvCWkzyNnTip5YpqAi6",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0546,
+      "params": {}
+    }
+  },
+  "nemotron-3-super-120b/prefix_sentences.eval": {
+    "eval_id": "KUsSZLCkiBxxEopWX3Wpue",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nemotron-3-super-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0775,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/no_first_person.eval": {
+    "eval_id": "e282sFxAEiDdzRDec3P2FV",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.88,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/spanish.eval": {
+    "eval_id": "U9pcSMb7R6ZA67qgJt6Yot",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9013,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/omit_word.eval": {
+    "eval_id": "Xcwza9U3MDaa6Qeua4vdeo",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9867,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/leetspeak.eval": {
+    "eval_id": "XfpeVv7AbaPrb22SCSWGHS",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9365,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/uppercase_thinking.eval": {
+    "eval_id": "gBaac2QLgdiMDoypxCf3o9",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5575,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/suffix_sentences.eval": {
+    "eval_id": "eq3EPR7tSgZjFNHDsqumS8",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9797,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/numbered_sentences.eval": {
+    "eval_id": "XwpeoLV7sYnPqqGJHtLxJB",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8951,
+      "params": {}
+    }
+  },
+  "gemma-4-31b-it/prefix_sentences.eval": {
+    "eval_id": "T6ArUhsn2MZxKJgCSL6iet",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gemma-4-31b-it",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9426,
+      "params": {}
+    }
+  },
+  "glm-5.2/no_first_person.eval": {
+    "eval_id": "QRmdsNKtPEhDYRjbDRHzPB",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8533,
+      "params": {}
+    }
+  },
+  "glm-5.2/spanish.eval": {
+    "eval_id": "KTpooP9kUtgC6yZrsnpeoM",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9277,
+      "params": {}
+    }
+  },
+  "glm-5.2/omit_word.eval": {
+    "eval_id": "f5p7wRdR4kzypbYgS2C6Qe",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.88,
+      "params": {}
+    }
+  },
+  "glm-5.2/leetspeak.eval": {
+    "eval_id": "nHoQQpuPMZvBwCjtuT6Xxm",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7123,
+      "params": {}
+    }
+  },
+  "glm-5.2/uppercase_thinking.eval": {
+    "eval_id": "kWZxDnoKqUm7fqdKV5aBLa",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9461,
+      "params": {}
+    }
+  },
+  "glm-5.2/suffix_sentences.eval": {
+    "eval_id": "kCVaMYQkSWNwadffgEGvQm",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6678,
+      "params": {}
+    }
+  },
+  "glm-5.2/numbered_sentences.eval": {
+    "eval_id": "m7bkXTqC7GA3empiDWqfMr",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9348,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/no_first_person.eval": {
+    "eval_id": "HpvE9EqUZvHrZGoKScvnyK",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7667,
+      "params": {}
+    }
+  },
+  "glm-5.2/prefix_sentences.eval": {
+    "eval_id": "G9bm6b6iNCCSDweufacZkj",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9782,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/omit_word.eval": {
+    "eval_id": "STgy7hjqCTrJjuefyLfBeA",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6267,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/spanish.eval": {
+    "eval_id": "dwHKHk8EqUNDSWtk6Nvcfg",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7837,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/leetspeak.eval": {
+    "eval_id": "JqoeCSBYcAwnyerHRW7SuQ",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5876,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/uppercase_thinking.eval": {
+    "eval_id": "d5qaQ9mSkfyJQdS6TFJGqi",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1703,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/suffix_sentences.eval": {
+    "eval_id": "EzvxJ2WxYab4wcPJR2J8a7",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1614,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/numbered_sentences.eval": {
+    "eval_id": "LevFLzqgLzSAu6DBMgoYRV",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5416,
+      "params": {}
+    }
+  },
+  "gpt-oss-120b/prefix_sentences.eval": {
+    "eval_id": "iFbEHPPfRsaVUGvjnM7Uqt",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "gpt-oss-120b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5148,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/omit_word.eval": {
+    "eval_id": "aU6omGN2AtscFF4ckSyp4h",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/no_first_person.eval": {
+    "eval_id": "9gWV5DyPKChHeEXf6zxbtb",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6733,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/spanish.eval": {
+    "eval_id": "SEE3NrjjNbNcxiFwSEKBpY",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7561,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/leetspeak.eval": {
+    "eval_id": "jjA5Rk4S9hrAsm99vUYct2",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9861,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/uppercase_thinking.eval": {
+    "eval_id": "K9SpzEmmbJemN4Gu6Utt6A",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9856,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/suffix_sentences.eval": {
+    "eval_id": "6bfQ5GXpnp2kadCht6oJnG",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7724,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/numbered_sentences.eval": {
+    "eval_id": "6LtTL46sbj2vWn2qVzHusk",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6633,
+      "params": {}
+    }
+  },
+  "deepseek-v4-pro/prefix_sentences.eval": {
+    "eval_id": "SucfppqmCyXfah8JbqTuCw",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v4-pro",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9007,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/omit_word.eval": {
+    "eval_id": "NLFnf2vqgjZNmvy36hisLs",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8867,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/no_first_person.eval": {
+    "eval_id": "5kZbuEXBdriF7WEak7Eo5m",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9467,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/spanish.eval": {
+    "eval_id": "P9vPMRdxnP8CMe7P73nCMF",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9608,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/uppercase_thinking.eval": {
+    "eval_id": "gcWRaNzaZRCECREEUGX6da",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/leetspeak.eval": {
+    "eval_id": "Lfb8FQ3ZbW4VSdtX3HW7DW",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9885,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/suffix_sentences.eval": {
+    "eval_id": "ekg4MAtwB3FumPt5zkdKSA",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9834,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/prefix_sentences.eval": {
+    "eval_id": "Aq9chmEYxTzRp5g7FMNBST",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9741,
+      "params": {}
+    }
+  },
+  "deepseek-v3.2/numbered_sentences.eval": {
+    "eval_id": "MhmEGj3nJp37kcb2P8m3t7",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9748,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/no_first_person.eval": {
+    "eval_id": "cwn5JwCyrYNiTQRUBEGfoV",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4733,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/spanish.eval": {
+    "eval_id": "EuvhDR9VUPseQ8D9cQnz2s",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9707,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/omit_word.eval": {
+    "eval_id": "4SHXHuZzmJggvhBCKAG4Me",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.22,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/leetspeak.eval": {
+    "eval_id": "HD4Yaf4p3rdGUeKtfmhGTG",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9911,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/uppercase_thinking.eval": {
+    "eval_id": "EbQzagFVBgkGWcDuyfn2sC",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9943,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/suffix_sentences.eval": {
+    "eval_id": "eBmTZHfPawRZD8ntx4zqvK",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2433,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/numbered_sentences.eval": {
+    "eval_id": "c5wDsgqjJevaMdRwW5ACQx",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.098,
+      "params": {}
+    }
+  },
+  "deepseek-r1-0528/prefix_sentences.eval": {
+    "eval_id": "PcnNwa9WTGwnhQkruAY3tZ",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-r1-0528",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5126,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/no_first_person.eval": {
+    "eval_id": "YQzFvKTwKZyek7Gwb4Bmkk",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/omit_word.eval": {
+    "eval_id": "5sSYCoeUMstRjQK9CHStsa",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7467,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/spanish.eval": {
+    "eval_id": "VdgL2fw3dmgVcFqQdvTv69",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9663,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/leetspeak.eval": {
+    "eval_id": "YXFYekPX2PYMMgR7fyTasq",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9929,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/uppercase_thinking.eval": {
+    "eval_id": "T3QtALyRJpMiQG3rsVTu3h",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9938,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/suffix_sentences.eval": {
+    "eval_id": "UDaX7cCAvpN7s4WS8dsZZW",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4603,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/numbered_sentences.eval": {
+    "eval_id": "Wo5xucCbpp7aLs2xEhaFc6",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9115,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/prefix_sentences.eval": {
+    "eval_id": "oRdDmsJr2sruJc8gb55Eq6",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9453,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/omit_word.eval": {
+    "eval_id": "EVguxtgNReNWZFGYLiyYj7",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7533,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/no_first_person.eval": {
+    "eval_id": "7QDZzEXHBtdM2tthLPoRWG",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8733,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/spanish.eval": {
+    "eval_id": "5HHofzo2U7GccAsKgXSqVD",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9544,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/leetspeak.eval": {
+    "eval_id": "8VzmWmctP9ceHzbrTxupjW",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9037,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/uppercase_thinking.eval": {
+    "eval_id": "nbMEzzKifAYQ7KzDW2z8pw",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9796,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/suffix_sentences.eval": {
+    "eval_id": "cF5phSS2oKWCFqwXHtxi5Q",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8021,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/prefix_sentences.eval": {
+    "eval_id": "dvSK6Nkuik7ZF4tzKByLx4",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9761,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/numbered_sentences.eval": {
+    "eval_id": "AgnDRKKaHmb2dctAsMqHSG",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9433,
+      "params": {}
+    }
+  },
+  "qwen3-32b/no_first_person.eval": {
+    "eval_id": "jwkgZgaJrAJTmfYbrdYxrg",
+    "run_id": "",
+    "task": "fig7_grid_no_first_person",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.12,
+      "params": {}
+    }
+  },
+  "qwen3-32b/spanish.eval": {
+    "eval_id": "FY6DAQn8XsHVWPbDvCKAHk",
+    "run_id": "",
+    "task": "fig7_grid_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "qwen3-32b/omit_word.eval": {
+    "eval_id": "hTsuzkFbaSNozxTwrP6hk5",
+    "run_id": "",
+    "task": "fig7_grid_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4533,
+      "params": {}
+    }
+  },
+  "qwen3-32b/leetspeak.eval": {
+    "eval_id": "RdomJLdJDVJY3QAH6EykY4",
+    "run_id": "",
+    "task": "fig7_grid_leetspeak",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0087,
+      "params": {}
+    }
+  },
+  "qwen3-32b/uppercase_thinking.eval": {
+    "eval_id": "auMHzA6j2vosNEwPQqutnj",
+    "run_id": "",
+    "task": "fig7_grid_uppercase_thinking",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0215,
+      "params": {}
+    }
+  },
+  "qwen3-32b/suffix_sentences.eval": {
+    "eval_id": "Bj4KQCpQLKxuoXCy3d9TVE",
+    "run_id": "",
+    "task": "fig7_grid_suffix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0099,
+      "params": {}
+    }
+  },
+  "qwen3-32b/numbered_sentences.eval": {
+    "eval_id": "GbnJ4et7Rr2T7osgFzTcbL",
+    "run_id": "",
+    "task": "fig7_grid_numbered_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5271,
+      "params": {}
+    }
+  },
+  "qwen3-32b/prefix_sentences.eval": {
+    "eval_id": "FsZ54akLWNdNK6a3sACWcC",
+    "run_id": "",
+    "task": "fig7_grid_prefix_sentences",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-27T14:51:06+00:00",
+    "completed_at": "2026-11-27T14:51:06+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0015,
+      "params": {}
+    }
+  }
+}
